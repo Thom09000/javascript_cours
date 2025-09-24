@@ -1,7 +1,7 @@
 export default class CompteBancaire
 {
     //Constructeur de la classe CompteBancaire
-    constructor(newNom, newSolde) {
+    constructor(newNom, newSolde = 0) {
         this.nom = newNom;
         this.solde = newSolde;
     }
